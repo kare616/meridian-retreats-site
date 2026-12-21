@@ -14,7 +14,7 @@ export default function Journal() {
             <article key={t}>
               <Ph src={img} alt="" ratio="r-43" sizes={i === 0 ? "(max-width: 900px) 100vw, 66vw" : "(max-width: 900px) 50vw, 33vw"} />
               <p className="cat">{c}</p>
-              <h3>{t}</h3>
+              <h2>{t}</h2>
             </article>
           ))}
         </div>

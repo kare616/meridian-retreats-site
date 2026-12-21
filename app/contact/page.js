@@ -2,7 +2,8 @@ import PageHero from "@/components/PageHero";
 import EnquiryForm from "@/components/EnquiryForm";
 import { CONTACT } from "@/lib/data";
 
-export const metadata = { title: "Begin your journey" };
+// Variants like /contact?retreat=the-ridge are the same page: point them at one canonical URL.
+export const metadata = { title: "Begin your journey", alternates: { canonical: "/contact" } };
 
 export default function Contact() {
   return (

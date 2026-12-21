@@ -48,7 +48,7 @@ export default function Header() {
         <div className="wrap hdr__in">
           <nav className="left" aria-label="Primary">{list(left)}</nav>
           <button className="menu-btn" aria-expanded={open} aria-controls="drawer" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
-          <Link href="/" className="logo" aria-label="Meridian Retreats, home"><b>MERIDIAN</b><span>Retreats</span></Link>
+          <Link href="/" className="logo"><b>MERIDIAN</b><span>Retreats</span></Link>
           <nav className="right" aria-label="Secondary">
             <ul>
               {right.map(([h, t]) => <li key={h}><Link href={h} aria-current={cur(h)}>{t}</Link></li>)}
